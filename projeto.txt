@@ -1,3 +1,6 @@
 Projeto de Controle de Versões
 Responsável: Ana Gabrielle Alves
 Curso: Programador FullStack
+- Levantamento de requisitos
+- Desenvolvimento
+- Testes
